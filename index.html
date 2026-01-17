@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Virtual Gallery</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="hud" class="hud">
+      <span id="hudStatus">Idle</span>
+      <span id="hudHint">Hold C to talk</span>
+    </div>
+
+    <main class="container">
+      <h1>Virtual Gallery</h1>
+
+      <section class="card">
+        <h2>Submit an artwork</h2>
+        <input id="fileInput" type="file" accept="image/*" />
+        <input id="titleInput" type="text" placeholder="Title (optional)" />
+        <input id="artistInput" type="text" placeholder="Artist (optional)" />
+        <textarea id="descInput" placeholder="Description (optional)"></textarea>
+        <button id="addBtn">Add to gallery</button>
+      </section>
+
+      <section class="card">
+        <h2>Exhibit Mode</h2>
+        <div class="viewer">
+          <img id="artImg" />
+          <div class="placard">
+            <div id="metaLine" class="meta"></div>
+            <div id="descLine" class="desc"></div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button id="prevBtn">← Prev</button>
+          <button id="nextBtn">Next →</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Comments</h2>
+        <div id="comments" class="comments"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

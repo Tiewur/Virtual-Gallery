@@ -1,0 +1,15 @@
+body { font-family: Arial, sans-serif; margin: 0; background: #0b0b0b; color: #fff; }
+.container { max-width: 900px; margin: 0 auto; padding: 24px; }
+.card { background: #151515; border: 1px solid #2a2a2a; border-radius: 12px; padding: 16px; margin: 16px 0; }
+input, textarea, button { width: 100%; margin: 8px 0; padding: 10px; border-radius: 8px; border: 1px solid #333; background: #0f0f0f; color: #fff; }
+button { cursor: pointer; }
+.viewer { display: flex; flex-direction: column; gap: 12px; align-items: center; }
+#artImg { width: 100%; max-height: 420px; object-fit: contain; background: #000; border-radius: 12px; border: 1px solid #333; }
+.placard { width: 100%; background: #101010; border: 1px solid #333; border-radius: 12px; padding: 12px; }
+.meta { opacity: 0.85; font-weight: bold; margin-bottom: 6px; }
+.desc { opacity: 0.85; }
+.controls { display: flex; gap: 12px; }
+.controls button { width: 50%; }
+.comments { display: flex; flex-direction: column; gap: 8px; }
+.comment { background: #101010; border: 1px solid #333; border-radius: 10px; padding: 10px; }
+.hud { position: fixed; top: 12px; left: 12px; background: rgba(0,0,0,0.75); border: 1px solid #333; border-radius: 10px; padding: 10px 12px; display: flex; gap: 12px; }
